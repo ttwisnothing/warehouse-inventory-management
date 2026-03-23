@@ -1,0 +1,13 @@
+@HTTP = http://localhost:7010
+@HTTPS = https://localhost:7020
+
+###
+GET {{HTTPS}}/api/coitem/custNum=DITHA01/dueDate=2025-11-10
+Accept: application/json
+
+###
+POST {{HTTP}}/api/coitem/check/scan-text
+Content-Type: application/json
+{
+  "scanText": "M125100016+PE-TC3-015-2+200+FIDITH1016+1+45+58"
+}
